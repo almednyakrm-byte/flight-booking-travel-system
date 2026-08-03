@@ -1,0 +1,44 @@
+{
+  "project_name": "تطبيق حجز طيران وسياحة مع نظام دفع إلكتروني",
+  "project_type": "booking_system",
+  "color_palette": "sky-500 and orange-300",
+  "modules": [
+    "flights",
+    "hotels",
+    "bookings"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "flight_list",
+    "hotel_list",
+    "booking_history"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "flight_list",
+      "hotel_list"
+    ],
+    "user": [
+      "index",
+      "flight_list",
+      "hotel_list",
+      "booking_history",
+      "login",
+      "register"
+    ],
+    "admin": [
+      "index",
+      "flight_list",
+      "hotel_list",
+      "booking_history",
+      "login",
+      "register",
+      "manage_flights",
+      "manage_hotels",
+      "manage_bookings"
+    ]
+  }
+}
